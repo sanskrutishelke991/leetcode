@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sanskrutishelke991/leetcode/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/sanskrutishelke991/leetcode/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/sanskrutishelke991/leetcode/tree/master/0706-design-hashmap) |
+| [0724-find-pivot-index](https://github.com/sanskrutishelke991/leetcode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sanskrutishelke991/leetcode/tree/master/0739-daily-temperatures) |
 | [0912-sort-an-array](https://github.com/sanskrutishelke991/leetcode/tree/master/0912-sort-an-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sanskrutishelke991/leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -194,4 +195,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sanskrutishelke991/leetcode/tree/master/0207-course-schedule) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/sanskrutishelke991/leetcode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
